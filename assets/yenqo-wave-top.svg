@@ -21,8 +21,7 @@
 <rect width="1200" height="272" fill="#171819"/>
 <path d="M0 135H1200M640 0v272M896 0v272M1152 0v272" stroke="#333436" stroke-dasharray="2 6"/>
 <rect width="1200" height="14" fill="url(#ticks)"/>
-<rect width="1200" height="14" fill="url(#ticks)" transform="translate(0 272) scale(1 -1)"/>
-<path d="M64 0v15M896 257v15" stroke="#ff6934" stroke-width="5"/>
+<path d="M64 0v15" stroke="#ff6934" stroke-width="5"/>
 <g id="wave" fill="none" stroke="url(#ink)" stroke-width="1.65">
   <path style="animation-delay:-6.00s" d="M530 97.0 C687 97.0 655 25.0 730 25.0 S812 169.0 885 169.0 S957 77.0 1260 77.0"/>
   <path style="animation-delay:-5.88s" d="M530 100.0 C694 100.0 662 28.4 737 28.4 S819 171.5 892 171.5 S964 80.0 1260 80.0"/>
