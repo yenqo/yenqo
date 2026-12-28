@@ -1,8 +1,8 @@
-<img src="./assets/nikita.svg" width="100%" alt="yenqo — Никита">
+<img src="./assets/yenqo-wave.svg" width="100%" alt="yenqo — Никита">
 
 Разрабатываю ПО для диагностики автомобилей и создаю веб-приложения. Мне интересно, как устроены цифровые системы и как применять языковые модели для поиска информации в документах.
 
-## <img src="./assets/projects.svg" width="26" height="26" align="center" alt=""> Избранные проекты
+## <img src="./assets/projects.svg" width="26" height="26" align="absmiddle" alt=""> Избранные проекты
 
 <table>
 <tr>
@@ -22,26 +22,26 @@
 </tr>
 </table>
 
-## <img src="./assets/activity.svg" width="26" height="26" align="center" alt=""> Активности
+## <img src="./assets/activity.svg" width="26" height="26" align="absmiddle" alt=""> Активности
 
 **Победитель и призёр** всероссийских и международных соревнований в сфере ИТ, инженерии и бизнеса.
 
 Разрабатываю собственные пет-проекты, участвую в кейс-чемпионатах и хакатонах.
 
-## <img src="./assets/work.svg" width="26" height="26" align="center" alt=""> Опыт
+## <img src="./assets/work.svg" width="26" height="26" align="absmiddle" alt=""> Опыт
 
 **2026 — сейчас** · Разработчик диагностического ПО в автомобильной промышленности<br>
 Пишу логику диагностики на Python и создаю интерфейсы на QML.
 
 **2024 — 2026** · Репетитор по информатике
 
-## <img src="./assets/education.svg" width="26" height="26" align="center" alt=""> Образование
+## <img src="./assets/education.svg" width="26" height="26" align="absmiddle" alt=""> Образование
 
 **2024–2028** · Учусь в бакалавриате по направлению **«Информатика и вычислительная техника»**.
 
 Изучаю цифровые системы и компьютерные сети, осваиваю программирование ПЛИС (FPGA). Особенно интересуюсь системным программированием и проектированием информационных систем.
 
-## <img src="./assets/tech.svg" width="26" height="26" align="center" alt=""> Технологии
+## <img src="./assets/tech.svg" width="26" height="26" align="absmiddle" alt=""> Технологии
 
 <p>
   <img src="https://skillicons.dev/icons?i=verilog" height="26" align="middle" alt=""> &nbsp; <strong>Цифровая схемотехника и FPGA</strong> · Verilog · Vivado
