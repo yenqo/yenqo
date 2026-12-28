@@ -1,0 +1,124 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 272" width="1200" height="272" role="img" aria-label="yenqo — Никита">
+<defs>
+  <clipPath id="frame"><rect width="1200" height="272" rx="14"/></clipPath>
+  <pattern id="ticks" width="64" height="14" patternUnits="userSpaceOnUse">
+    <path d="M0 0v13M16 0v6M32 0v6M48 0v6" stroke="#767674" stroke-width="2"/>
+  </pattern>
+
+  <pattern id="etch" width="4" height="4" patternUnits="userSpaceOnUse">
+    <path d="M1 0v4" stroke="#ff8149" stroke-width="1.6"/>
+  </pattern>
+  <pattern id="contacts" width="8" height="8" patternUnits="userSpaceOnUse">
+    <rect width="5" height="5" fill="#ed6b36"/>
+  </pattern>
+  <g id="bank" stroke="#ff834a" stroke-width="1.2">
+    <path d="M0 0h26v26H0z" fill="#532c1d"/>
+    <path d="M3 3h12v20H3zM18 3h5v8h-5zM18 15h5v8h-5z" fill="url(#etch)" stroke-width=".7"/>
+  </g>
+  <g id="traces" fill="none" stroke-width="1.5" stroke="#db6537">
+    <path d="M68 -35H205l55 -55H264"/>
+    <circle cx="268" cy="-90" r="3.5"/>
+    <path d="M93 -25H207l44 -44H270"/>
+    <circle cx="274" cy="-69" r="3.5"/>
+    <path d="M118 -15H209l33 -33H276"/>
+    <circle cx="280" cy="-48" r="3.5"/>
+    <path class="signal" style="animation-delay:-3.35s" stroke="#ffba80" stroke-width="3" stroke-dasharray="16 274" d="M118 -15H209l33 -33H276"/>
+    <path d="M143 -5H211l22 -22H282"/>
+    <circle cx="286" cy="-27" r="3.5"/>
+    <path d="M168 5H213l11 -11H288"/>
+    <circle cx="292" cy="-6" r="3.5"/>
+    <path d="M193 15H215l0 0H294"/>
+    <circle cx="298" cy="15" r="3.5"/>
+    <path class="signal" style="animation-delay:-2.0s" stroke="#ffba80" stroke-width="3" stroke-dasharray="16 274" d="M193 15H215l0 0H294"/>
+    <path d="M168 25H213l11 11H288"/>
+    <circle cx="292" cy="36" r="3.5"/>
+    <path d="M143 35H211l22 22H282"/>
+    <circle cx="286" cy="57" r="3.5"/>
+    <path d="M118 45H209l33 33H276"/>
+    <circle cx="280" cy="78" r="3.5"/>
+    <path class="signal" style="animation-delay:-0.6499999999999999s" stroke="#ffba80" stroke-width="3" stroke-dasharray="16 274" d="M118 45H209l33 33H276"/>
+    <path d="M93 55H207l44 44H270"/>
+    <circle cx="274" cy="99" r="3.5"/>
+    <path d="M68 65H205l55 55H264"/>
+    <circle cx="268" cy="120" r="3.5"/>
+  </g>
+</defs>
+<style>
+@keyframes run { to { stroke-dashoffset: -290 } }
+@keyframes scan { 0%, 45%, 100% { opacity: .2 } 16% { opacity: .9 } }
+@media (prefers-reduced-motion: no-preference) {
+  .signal { animation: run 3.8s linear infinite }
+  .cell { animation: scan 5s ease-in-out infinite }
+}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="272" fill="#171819"/>
+<path d="M0 135H1200M640 0v272M896 0v272M1152 0v272" stroke="#333436" stroke-dasharray="2 6"/>
+<rect width="1200" height="14" fill="url(#ticks)"/>
+<rect width="1200" height="14" fill="url(#ticks)" transform="translate(0 272) scale(1 -1)"/>
+<path d="M64 0v15M896 257v15" stroke="#ff6934" stroke-width="5"/>
+
+<g transform="translate(888 135)">
+  <use xlink:href="#traces"/>
+  <use xlink:href="#traces" transform="scale(-1 1)"/>
+  <path d="M-200 34l200-80 200 80-200 80z" stroke="#ff7841" stroke-width="1.6" fill="#201b19"/>
+  <path d="M-200 29l200-80 200 80-200 80z" stroke="#ff7841" stroke-width="1.6" fill="#201b19"/>
+  <path d="M-200 24l200-80 200 80-200 80z" stroke="#ff7841" stroke-width="1.6" fill="#201b19"/>
+  <path d="M-200 19l200-80 200 80-200 80z" stroke="#ff7841" stroke-width="1.6" fill="#201b19"/>
+  <path d="M-200 14l200-80 200 80-200 80z" stroke="#ff7841" stroke-width="1.6" fill="#201b19"/>
+  <g transform="matrix(1 .4 -1 .4 0 14)">
+    <rect x="-94" y="-94" width="188" height="188" fill="url(#contacts)"/>
+    <rect x="-81" y="-81" width="162" height="162" fill="#211b19" stroke="#ff8248"/>
+  </g>
+  <path d="M-144-31v24L0 51 144-7v-24" fill="#a43e14" stroke="#ff743e" stroke-width="2"/>
+  <path d="M0 51v-24l144-58v24z" fill="#612e1b"/>
+  <path d="M-144-18 0 40 144-18" stroke="#ff8a4e" stroke-width="2" fill="none"/>
+  <g transform="matrix(1 .4 -1 .4 0 -31)">
+    <rect x="-72" y="-72" width="144" height="144" fill="#231d1a" stroke="#ff8046" stroke-width="3"/>
+    <rect x="-66" y="-66" width="132" height="132" fill="none" stroke="#ff854e"/>
+    <use xlink:href="#bank" x="-61" y="-61"/>
+    <rect class="cell" style="animation-delay:-5.00s" x="-61" y="-61" width="26" height="26" fill="#ff7939" opacity="0.7"/>
+    <use xlink:href="#bank" x="-61" y="-29"/>
+    <rect class="cell" style="animation-delay:-4.72s" x="-61" y="-29" width="26" height="26" fill="#ff7939" opacity="0.15"/>
+    <use xlink:href="#bank" x="-61" y="3"/>
+    <rect class="cell" style="animation-delay:-4.44s" x="-61" y="3" width="26" height="26" fill="#ff7939" opacity="0.15"/>
+    <use xlink:href="#bank" x="-61" y="35"/>
+    <rect class="cell" style="animation-delay:-4.16s" x="-61" y="35" width="26" height="26" fill="#ff7939" opacity="0.7"/>
+    <use xlink:href="#bank" x="-29" y="-61"/>
+    <rect class="cell" style="animation-delay:-4.35s" x="-29" y="-61" width="26" height="26" fill="#ff7939" opacity="0.15"/>
+    <use xlink:href="#bank" x="-29" y="-29"/>
+    <rect class="cell" style="animation-delay:-4.07s" x="-29" y="-29" width="26" height="26" fill="#ff7939" opacity="0.15"/>
+    <use xlink:href="#bank" x="-29" y="3"/>
+    <rect class="cell" style="animation-delay:-3.79s" x="-29" y="3" width="26" height="26" fill="#ff7939" opacity="0.7"/>
+    <use xlink:href="#bank" x="-29" y="35"/>
+    <rect class="cell" style="animation-delay:-3.51s" x="-29" y="35" width="26" height="26" fill="#ff7939" opacity="0.15"/>
+    <use xlink:href="#bank" x="3" y="-61"/>
+    <rect class="cell" style="animation-delay:-3.70s" x="3" y="-61" width="26" height="26" fill="#ff7939" opacity="0.15"/>
+    <use xlink:href="#bank" x="3" y="-29"/>
+    <rect class="cell" style="animation-delay:-3.42s" x="3" y="-29" width="26" height="26" fill="#ff7939" opacity="0.7"/>
+    <use xlink:href="#bank" x="3" y="3"/>
+    <rect class="cell" style="animation-delay:-3.14s" x="3" y="3" width="26" height="26" fill="#ff7939" opacity="0.15"/>
+    <use xlink:href="#bank" x="3" y="35"/>
+    <rect class="cell" style="animation-delay:-2.86s" x="3" y="35" width="26" height="26" fill="#ff7939" opacity="0.15"/>
+    <use xlink:href="#bank" x="35" y="-61"/>
+    <rect class="cell" style="animation-delay:-3.05s" x="35" y="-61" width="26" height="26" fill="#ff7939" opacity="0.7"/>
+    <use xlink:href="#bank" x="35" y="-29"/>
+    <rect class="cell" style="animation-delay:-2.77s" x="35" y="-29" width="26" height="26" fill="#ff7939" opacity="0.15"/>
+    <use xlink:href="#bank" x="35" y="3"/>
+    <rect class="cell" style="animation-delay:-2.49s" x="35" y="3" width="26" height="26" fill="#ff7939" opacity="0.15"/>
+    <use xlink:href="#bank" x="35" y="35"/>
+    <rect class="cell" style="animation-delay:-2.21s" x="35" y="35" width="26" height="26" fill="#ff7939" opacity="0.7"/>
+  </g>
+</g>
+<!-- yenqo -->
+<g transform="translate(64 68)" fill="none" stroke="#f5f3ee" stroke-width="19">
+  <path d="M9 0v40q0 26 26 26t28-27M63 0v71q0 31-31 31H13"/>
+  <path d="M151 54q-7 14-27 14c-42 0-43-62-2-62q30 0 30 31H93" stroke-width="16"/>
+  <path d="M183 75V1M183 38q0-31 29-31 25 0 25 28v40"/>
+  <circle cx="299" cy="37" r="31"/>
+  <path d="M330 1v101"/>
+  <circle cx="393" cy="37" r="31"/>
+</g>
+<text x="65" y="225" fill="#a5a6a8" font-family="Arial, sans-serif" font-size="32" letter-spacing="1">Никита</text>
+</g>
+</svg>
