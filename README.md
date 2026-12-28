@@ -37,15 +37,29 @@
 ## Технологии
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,qt,django,fastapi,postgres" height="44" alt="C++, Python, Java, Qt (QML), Django, FastAPI, PostgreSQL">
-  <img src="https://skillicons.dev/icons?i=react,ts,html,css,git,docker,bash" height="44" alt="React, TypeScript, HTML, CSS, Git, Docker, Bash">
+  <img src="https://skillicons.dev/icons?i=verilog" height="26" align="middle" alt=""> &nbsp; <strong>Цифровая схемотехника и FPGA</strong> · Verilog · Vivado
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,python,java" height="26" align="middle" alt=""> &nbsp; <strong>Языки программирования</strong> · C++ · Python · Java
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=qt,html,css" height="26" align="middle" alt=""> &nbsp; <strong>Интерфейсы</strong> · Qt / QML · HTML · CSS
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=django,fastapi,postgres" height="26" align="middle" alt=""> &nbsp; <strong>Бэкенд и базы данных</strong> · Django · FastAPI · PostgreSQL · SQL
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,docker,bash" height="26" align="middle" alt=""> &nbsp; <strong>Инструменты</strong> · Git · Docker · Bash · DBeaver · UML
 </p>
 
 <details>
 <summary>Языки и дополнительные навыки</summary>
 
-- Уверенно пишу на Python, владею C++ на среднем уровне и знаю основы Java. Также работаю с Verilog.
-- Работаю с SQL, DBeaver и UML.
+- Уверенно пишу на Python, владею C++ на среднем уровне и знаю основы Java.
 - Интересуюсь компьютерным зрением, RAG и агентными системами. Использую ИИ-агентов для планирования и разработки ПО.
 - Занимаюсь 3D-моделированием и пайкой, готовлю презентации и защищаю проекты.
 - Английский — B2.
