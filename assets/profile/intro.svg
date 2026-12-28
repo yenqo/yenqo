@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="321" viewBox="0 0 880 321" font-family="Arial, sans-serif">
+<title>yenqo — Никита. Разрабатываю ПО для диагностики автомобилей и создаю веб-приложения. Мне интересно, как устроены цифровые системы и как применять языковые модели для поиска информации в документах.</title>
+<defs><clipPath id="page"><rect width="880" height="321" rx="16"/></clipPath></defs>
+<g clip-path="url(#page)">
+<rect width="880" height="321" fill="#171819"/>
+<g transform="translate(-10 0) scale(0.74)"><defs>
+  <clipPath id="frame"><rect width="1200" height="272" rx="14"/></clipPath>
+  <pattern id="ticks" width="64" height="14" patternUnits="userSpaceOnUse">
+    <path d="M0 0v13M16 0v6M32 0v6M48 0v6" stroke="#767674" stroke-width="2"/>
+  </pattern>
+  <linearGradient id="ink">
+    <stop stop-color="#fa612d" stop-opacity="0"/>
+    <stop offset=".29" stop-color="#ff642b"/>
+    <stop offset=".69" stop-color="#ff9158"/>
+    <stop offset="1" stop-color="#ff5724"/>
+  </linearGradient>
+</defs>
+<style>
+@keyframes scan { 0%, 40%, 100% { opacity: .54 } 14% { opacity: 1; stroke-width: 2.6 } }
+@media (prefers-reduced-motion: no-preference) {
+  #wave path { animation: scan 6s ease-in-out infinite }
+}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="272" fill="#171819"/>
+<path d="M0 135H1200M640 0v272M896 0v272M1152 0v272" stroke="#333436" stroke-dasharray="2 6"/>
+<rect width="1200" height="14" fill="url(#ticks)"/>
+<path d="M64 0v15" stroke="#ff6934" stroke-width="5"/>
+<g id="wave" fill="none" stroke="url(#ink)" stroke-width="1.65">
+  <path style="animation-delay:-6.00s" d="M530 97.0 C687 97.0 655 25.0 730 25.0 S812 169.0 885 169.0 S957 77.0 1260 77.0"/>
+  <path style="animation-delay:-5.88s" d="M530 100.0 C694 100.0 662 28.4 737 28.4 S819 171.5 892 171.5 S964 80.0 1260 80.0"/>
+  <path style="animation-delay:-5.75s" d="M530 102.9 C702 102.9 670 32.6 745 32.6 S827 173.2 900 173.2 S972 82.9 1260 82.9"/>
+  <path style="animation-delay:-5.63s" d="M530 105.9 C709 105.9 677 37.7 752 37.7 S834 174.1 907 174.1 S979 85.9 1260 85.9"/>
+  <path style="animation-delay:-5.50s" d="M530 108.9 C717 108.9 685 43.5 760 43.5 S842 174.2 915 174.2 S987 88.9 1260 88.9"/>
+  <path style="animation-delay:-5.38s" d="M530 111.8 C724 111.8 692 50.1 767 50.1 S849 173.5 922 173.5 S994 91.8 1260 91.8"/>
+  <path style="animation-delay:-5.26s" d="M530 114.8 C732 114.8 700 57.5 775 57.5 S857 172.1 930 172.1 S1002 94.8 1260 94.8"/>
+  <path style="animation-delay:-5.13s" d="M530 117.8 C739 117.8 707 65.5 782 65.5 S864 170.0 937 170.0 S1009 97.8 1260 97.8"/>
+  <path style="animation-delay:-5.01s" d="M530 120.7 C747 120.7 715 74.1 790 74.1 S872 167.3 945 167.3 S1017 100.7 1260 100.7"/>
+  <path style="animation-delay:-4.88s" d="M530 123.7 C754 123.7 722 83.3 797 83.3 S879 164.1 952 164.1 S1024 103.7 1260 103.7"/>
+  <path style="animation-delay:-4.76s" d="M530 126.7 C762 126.7 730 92.9 805 92.9 S887 160.4 960 160.4 S1032 106.7 1260 106.7"/>
+  <path style="animation-delay:-4.63s" d="M530 129.6 C770 129.6 738 103.0 813 103.0 S895 156.3 968 156.3 S1040 109.6 1260 109.6"/>
+  <path style="animation-delay:-4.51s" d="M530 132.6 C777 132.6 745 113.3 820 113.3 S902 151.8 975 151.8 S1047 112.6 1260 112.6"/>
+  <path style="animation-delay:-4.39s" d="M530 135.6 C785 135.6 753 123.9 828 123.9 S910 147.2 983 147.2 S1055 115.6 1260 115.6"/>
+  <path style="animation-delay:-4.26s" d="M530 138.5 C792 138.5 760 134.6 835 134.6 S917 142.4 990 142.4 S1062 118.5 1260 118.5"/>
+  <path style="animation-delay:-4.14s" d="M530 141.5 C800 141.5 768 145.4 843 145.4 S925 137.6 998 137.6 S1070 121.5 1260 121.5"/>
+  <path style="animation-delay:-4.01s" d="M530 144.4 C807 144.4 775 156.1 850 156.1 S932 132.8 1005 132.8 S1077 124.4 1260 124.4"/>
+  <path style="animation-delay:-3.89s" d="M530 147.4 C815 147.4 783 166.7 858 166.7 S940 128.2 1013 128.2 S1085 127.4 1260 127.4"/>
+  <path style="animation-delay:-3.77s" d="M530 150.4 C822 150.4 790 177.0 865 177.0 S947 123.7 1020 123.7 S1092 130.4 1260 130.4"/>
+  <path style="animation-delay:-3.64s" d="M530 153.3 C830 153.3 798 187.1 873 187.1 S955 119.6 1028 119.6 S1100 133.3 1260 133.3"/>
+  <path style="animation-delay:-3.52s" d="M530 156.3 C838 156.3 806 196.7 881 196.7 S963 115.9 1036 115.9 S1108 136.3 1260 136.3"/>
+  <path style="animation-delay:-3.39s" d="M530 159.3 C845 159.3 813 205.9 888 205.9 S970 112.7 1043 112.7 S1115 139.3 1260 139.3"/>
+  <path style="animation-delay:-3.27s" d="M530 162.2 C853 162.2 821 214.5 896 214.5 S978 110.0 1051 110.0 S1123 142.2 1260 142.2"/>
+  <path style="animation-delay:-3.14s" d="M530 165.2 C860 165.2 828 222.5 903 222.5 S985 107.9 1058 107.9 S1130 145.2 1260 145.2"/>
+  <path style="animation-delay:-3.02s" d="M530 168.2 C868 168.2 836 229.9 911 229.9 S993 106.5 1066 106.5 S1138 148.2 1260 148.2"/>
+  <path style="animation-delay:-2.90s" d="M530 171.1 C875 171.1 843 236.5 918 236.5 S1000 105.8 1073 105.8 S1145 151.1 1260 151.1"/>
+  <path style="animation-delay:-2.77s" d="M530 174.1 C883 174.1 851 242.3 926 242.3 S1008 105.9 1081 105.9 S1153 154.1 1260 154.1"/>
+  <path style="animation-delay:-2.65s" d="M530 177.1 C890 177.1 858 247.4 933 247.4 S1015 106.8 1088 106.8 S1160 157.1 1260 157.1"/>
+  <path style="animation-delay:-2.52s" d="M530 180.0 C898 180.0 866 251.6 941 251.6 S1023 108.5 1096 108.5 S1168 160.0 1260 160.0"/>
+  <path style="animation-delay:-2.40s" d="M530 183.0 C906 183.0 874 255.0 949 255.0 S1031 111.0 1104 111.0 S1176 163.0 1260 163.0"/>
+</g>
+<!-- yenqo -->
+<g transform="translate(64 68)" fill="none" stroke="#f5f3ee" stroke-width="19">
+  <path d="M9 0v40q0 26 26 26t28-27M63 0v71q0 31-31 31H13"/>
+  <path d="M151 54q-7 14-27 14c-42 0-43-62-2-62q30 0 30 31H93" stroke-width="16"/>
+  <path d="M183 75V1M183 38q0-31 29-31 25 0 25 28v40"/>
+  <circle cx="299" cy="37" r="31"/>
+  <path d="M330 1v101"/>
+  <circle cx="393" cy="37" r="31"/>
+</g>
+<text x="65" y="225" fill="#a5a6a8" font-family="Arial, sans-serif" font-size="32" letter-spacing="1">Никита</text>
+</g>
+</g>
+<text x="36" y="225" font-size="20" fill="#f6f4ee" font-weight="400" >Разрабатываю ПО для диагностики автомобилей и создаю веб-приложения. Мне</text>
+<text x="36" y="254" font-size="20" fill="#f6f4ee" font-weight="400" >интересно, как устроены цифровые системы и как применять языковые модели</text>
+<text x="36" y="283" font-size="20" fill="#f6f4ee" font-weight="400" >для поиска информации в документах.</text>
+</g></svg>

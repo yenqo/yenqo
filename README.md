@@ -1,67 +1,36 @@
-<img src="./assets/yenqo-wave-top.svg" width="100%" alt="yenqo — Никита">
+<picture>
+  <source media="(max-width: 767px)" srcset="./assets/profile/intro-small.svg">
+  <img src="./assets/profile/intro.svg" width="100%" alt="yenqo — Никита. Разрабатываю ПО для диагностики автомобилей и создаю веб-приложения. Мне интересно, как устроены цифровые системы и как применять языковые модели для поиска информации в документах.">
+</picture>
 
-Разрабатываю ПО для диагностики автомобилей и создаю веб-приложения. Мне интересно, как устроены цифровые системы и как применять языковые модели для поиска информации в документах.
+<a href="https://github.com/yenqo/hack-change-psb">
+<picture>
+  <source media="(max-width: 767px)" srcset="./assets/profile/legal-assistant-small.svg">
+  <img src="./assets/profile/legal-assistant.svg" width="100%" alt="Избранные проекты — Юридический ИИ-ассистент ↗ — 🥈 2-е место на хакатоне — Руководил командой и разрабатывал серверную часть и интерфейс. Ассистент находит ответы в документах, приводит цитаты и сообщает, если данных недостаточно. — FastAPI · React · TypeScript · RAG">
+</picture>
+</a>
 
-### <img src="./assets/projects.svg" width="22" height="22" align="absmiddle" alt=""> Избранные проекты
+<a href="./assets/online-school.jpg">
+<picture>
+  <source media="(max-width: 767px)" srcset="./assets/profile/online-school-small.svg">
+  <img src="./assets/profile/online-school.svg" width="100%" alt="Платформа онлайн-школы — Объединил курсы, расписание, учебные материалы и общение на одной платформе. В школе зарегистрировались более 500 пользователей. — Python · Django · PostgreSQL">
+</picture>
+</a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/yenqo/hack-change-psb"><img src="./assets/legal-assistant.jpg" width="100%" alt="Чат юридического ассистента с примерами вопросов и панелью документов"></a>
-<h3><a href="https://github.com/yenqo/hack-change-psb">Юридический ИИ-ассистент ↗</a></h3>
-<p><strong>🥈 2-е место на хакатоне</strong></p>
-<p>Руководил командой и разрабатывал серверную часть и интерфейс. Ассистент находит ответы в документах, приводит цитаты и сообщает, если данных недостаточно.</p>
-<p><code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>RAG</code></p>
-</td>
-<td width="50%" valign="top">
-<img src="./assets/online-school.jpg" width="100%" alt="Главная страница онлайн-школы с курсами и расписанием">
-<h3>Платформа онлайн-школы</h3>
-<p>Объединил курсы, расписание, учебные материалы и общение на одной платформе. В школе зарегистрировались <strong>более 500 пользователей</strong>.</p>
-<p><code>Python</code> <code>Django</code> <code>PostgreSQL</code></p>
-</td>
-</tr>
-</table>
+<picture>
+  <source media="(max-width: 767px)" srcset="./assets/profile/activity-small.svg">
+  <img src="./assets/profile/activity.svg" width="100%" alt="Активности — Победитель и призёр всероссийских и международных соревнований в сфере ИТ, инженерии и бизнеса. — Разрабатываю собственные пет-проекты, участвую в кейс-чемпионатах и хакатонах.">
+</picture>
 
-### <img src="./assets/activity.svg" width="22" height="22" align="absmiddle" alt=""> Активности
+<picture>
+  <source media="(max-width: 767px)" srcset="./assets/profile/path-small.svg">
+  <img src="./assets/profile/path.svg" width="100%" alt="Опыт — 2026 — сейчас · Разработчик диагностического ПО в автомобильной промышленности — Пишу логику диагностики на Python и создаю интерфейсы на QML. — 2024 — 2026 · Репетитор по информатике — Образование — 2024–2028 · Учусь в бакалавриате по направлению «Информатика и вычислительная техника». — Изучаю цифровые системы и компьютерные сети, осваиваю программирование ПЛИС (FPGA). Особенно интересуюсь системным программированием и проектированием информационных систем.">
+</picture>
 
-**Победитель и призёр** всероссийских и международных соревнований в сфере ИТ, инженерии и бизнеса.
-
-Разрабатываю собственные пет-проекты, участвую в кейс-чемпионатах и хакатонах.
-
-### <img src="./assets/work.svg" width="22" height="22" align="absmiddle" alt=""> Опыт
-
-**2026 — сейчас** · Разработчик диагностического ПО в автомобильной промышленности<br>
-Пишу логику диагностики на Python и создаю интерфейсы на QML.
-
-**2024 — 2026** · Репетитор по информатике
-
-### <img src="./assets/education.svg" width="22" height="22" align="absmiddle" alt=""> Образование
-
-**2024–2028** · Учусь в бакалавриате по направлению **«Информатика и вычислительная техника»**.
-
-Изучаю цифровые системы и компьютерные сети, осваиваю программирование ПЛИС (FPGA). Особенно интересуюсь системным программированием и проектированием информационных систем.
-
-### <img src="./assets/tech.svg" width="22" height="22" align="absmiddle" alt=""> Технологии
-
-<p>
-  <img src="https://skillicons.dev/icons?i=verilog" height="26" align="middle" alt=""> &nbsp; <strong>Цифровая схемотехника и FPGA</strong> · Verilog · Vivado
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,java" height="26" align="middle" alt=""> &nbsp; <strong>Языки программирования</strong> · C++ · Python · Java
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=qt,html,css" height="26" align="middle" alt=""> &nbsp; <strong>Интерфейсы</strong> · Qt / QML · HTML · CSS
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=django,fastapi,postgres" height="26" align="middle" alt=""> &nbsp; <strong>Бэкенд и базы данных</strong> · Django · FastAPI · PostgreSQL · SQL
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,docker,bash" height="26" align="middle" alt=""> &nbsp; <strong>Инструменты</strong> · Git · Docker · Bash · DBeaver · UML
-</p>
+<picture>
+  <source media="(max-width: 767px)" srcset="./assets/profile/tech-small.svg">
+  <img src="./assets/profile/tech.svg" width="100%" alt="Технологии. Цифровая схемотехника и FPGA · Verilog · Vivado. Языки программирования · C++ · Python · Java. Интерфейсы · Qt / QML · HTML · CSS. Бэкенд и базы данных · Django · FastAPI · PostgreSQL · SQL. Инструменты · Git · Docker · Bash · DBeaver · UML">
+</picture>
 
 <details>
 <summary>Языки и дополнительные навыки</summary>

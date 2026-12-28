@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="403" viewBox="0 0 400 403" font-family="Arial, sans-serif">
+<title>Технологии. Цифровая схемотехника и FPGA · Verilog · Vivado. Языки программирования · C++ · Python · Java. Интерфейсы · Qt / QML · HTML · CSS. Бэкенд и базы данных · Django · FastAPI · PostgreSQL · SQL. Инструменты · Git · Docker · Bash · DBeaver · UML</title>
+<defs><clipPath id="page"><rect width="400" height="403" rx="16"/></clipPath></defs>
+<g clip-path="url(#page)">
+<rect width="400" height="403" fill="#171819"/>
+<text x="22" y="44" font-size="14" fill="#ff713a" font-weight="600" font-family="monospace">05</text>
+<text x="56" y="46" font-size="23" fill="#f6f4ee" font-weight="700" letter-spacing="-.6">Технологии</text>
+<path transform="translate(22 71) scale(.9)" d="M3 3h18v18H3zM8 8h8v8H8zM8 0v3m8-3v3M8 21v3m8-3v3M0 8h3m-3 8h3m18-8h3m-3 8h3" stroke="#ff713a" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="57" y="89" font-size="17" fill="#f6f4ee" font-weight="700" >Цифровая схемотехника и FPGA</text>
+<text x="57" y="114" font-size="16" fill="#b3b3b2" font-weight="400" >Verilog · Vivado</text>
+<path transform="translate(22 135) scale(.9)" d="M7 5l-6 7 6 7m10-14 6 7-6 7M14 2l-4 20" stroke="#ff713a" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="57" y="153" font-size="17" fill="#f6f4ee" font-weight="700" >Языки программирования</text>
+<text x="57" y="178" font-size="16" fill="#b3b3b2" font-weight="400" >C++ · Python · Java</text>
+<path transform="translate(22 199) scale(.9)" d="M1 3h22v18H1zM1 9h22M8 9v12" stroke="#ff713a" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="57" y="217" font-size="17" fill="#f6f4ee" font-weight="700" >Интерфейсы</text>
+<text x="57" y="242" font-size="16" fill="#b3b3b2" font-weight="400" >Qt / QML · HTML · CSS</text>
+<path transform="translate(22 263) scale(.9)" d="M2 6q10-8 20 0v12q-10 8-20 0zM2 6q10 8 20 0M2 12q10 8 20 0" stroke="#ff713a" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="57" y="281" font-size="17" fill="#f6f4ee" font-weight="700" >Бэкенд и базы данных</text>
+<text x="57" y="306" font-size="16" fill="#b3b3b2" font-weight="400" >Django · FastAPI · PostgreSQL · SQL</text>
+<path transform="translate(22 327) scale(.9)" d="M3 5l7 7-7 7m10 0h9" stroke="#ff713a" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="57" y="345" font-size="17" fill="#f6f4ee" font-weight="700" >Инструменты</text>
+<text x="57" y="370" font-size="16" fill="#b3b3b2" font-weight="400" >Git · Docker · Bash · DBeaver · UML</text>
+</g></svg>
