@@ -18,8 +18,8 @@
 </a>
 
 <picture>
-  <source media="(max-width: 767px)" srcset="./assets/profile/activity-small.svg">
-  <img src="./assets/profile/activity.svg" width="100%" alt="Активности — Победитель и призёр всероссийских и международных соревнований в сфере ИТ, инженерии и бизнеса. — Разрабатываю собственные пет-проекты, участвую в кейс-чемпионатах и хакатонах.">
+  <source media="(max-width: 767px)" srcset="./assets/profile/activity-orbit-small.svg">
+  <img src="./assets/profile/activity-orbit.svg" width="100%" alt="Активности — Победитель и призёр всероссийских и международных соревнований в сфере ИТ, инженерии и бизнеса. — Разрабатываю собственные пет-проекты, участвую в кейс-чемпионатах и хакатонах.">
 </picture>
 
 <picture>

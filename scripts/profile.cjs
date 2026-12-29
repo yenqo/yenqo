@@ -105,7 +105,7 @@ function panel(id, alt, draw, href) {
 <title>${alt}</title>
 <defs><clipPath id="page"><rect width="${W}" height="${H}" rx="16"/></clipPath></defs>
 <g clip-path="url(#page)">
-<rect width="${W}" height="${H}" fill="${id === "activity" ? o : bg}"/>
+<rect width="${W}" height="${H}" fill="${id === "activity-orbit" ? o : bg}"/>
 ${items.join("\n")}
 </g></svg>\n`,
     );
@@ -202,7 +202,7 @@ for (let i = 0; i < 2; i++) {
       : "https://github.com/yenqo/hack-change-psb",
   );
 }
-panel("activity", [act, win, pet].join(" — "), () => {
+panel("activity-orbit", [act, win, pet].join(" — "), () => {
   title(X, M ? 46 : 54, 2, act, true);
   let y = lines(
     X,
@@ -219,11 +219,29 @@ panel("activity", [act, win, pet].join(" — "), () => {
   items.push(
     `<g transform="translate(${M ? 340 : 744} ${M ? 42 : H / 2}) scale(${k})" stroke="${ink}" stroke-width="${M ? 3 : 1.5}" fill="none">`,
   );
-  for (let i = 0; i < 34; i++)
+  const count = 34;
+  const period = 9;
+  items.push(`<style>
+@keyframes spin { to { transform: rotate(360deg) } }
+@keyframes ripple {
+  0%, 42%, 100% { stroke: ${ink} }
+  12%, 30% { stroke: #74321f }
+  21% { stroke: #ffe0a5 }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .orbit { transform-origin: 0 0; animation: spin 54s linear infinite }
+  .orbit ellipse { animation: ripple ${period}s ease-in-out infinite }
+}
+</style>
+<g class="orbit">`);
+  for (let i = 0; i < count; i++) {
+    const phase = i / count;
+    const delay = ((phase - 1) * period).toFixed(3);
     items.push(
-      `<ellipse cx="30" cy="0" rx="77" ry="42" transform="rotate(${((360 * i) / 34).toFixed(1)})"/>`,
+      `<ellipse cx="30" cy="0" rx="77" ry="42" transform="rotate(${(360 * phase).toFixed(3)})" style="animation-delay:${delay}s"/>`,
     );
-  items.push("</g>");
+  }
+  items.push("</g></g>");
 });
 panel("path", [exp, first, job, second, edu, degree, study].join(" — "), () => {
   let tx = M ? X : 310,
